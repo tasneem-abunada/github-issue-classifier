@@ -1,9 +1,9 @@
-<!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=GitHub%20Issue%20Classifier&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Automated%20NLP%20Triage%20%26%20Machine%20Learning%20Pipeline&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
-</div>
 
-<p align="center">
+# 🐛 GitHub Issue Classifier
+### Automated NLP Triage & Machine Learning Pipeline
+
+<p>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-Data%20Engineering-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--Learn-ML%20Models-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
@@ -11,11 +11,13 @@
   <img src="https://img.shields.io/badge/Google%20Colab-Environment-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 </p>
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Dataset-13%2C973%20Clean%20Issues-6f42c1?style=flat-square" />
   <img src="https://img.shields.io/badge/Split-80%25%20Train%20%7C%2020%25%20Test-0366d6?style=flat-square" />
   <img src="https://img.shields.io/badge/Milestone-Steps%201%20%26%202%20Completed-2ea44f?style=flat-square" />
 </p>
+
+</div>
 
 ---
 
