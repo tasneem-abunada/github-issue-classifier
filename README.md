@@ -46,3 +46,57 @@ flowchart LR
     style D fill:#1e293b,stroke:#34d399,color:#fff
     style E fill:#1e293b,stroke:#fbbf24,color:#fff
     style F fill:#1e293b,stroke:#f472b6,color:#fff
+```
+
+---
+
+## 📊 Dataset Breakdown & Preprocessing
+
+The dataset is sourced from **[Kaggle — Helpdesk Tickets: High Quality GitHub Issue](https://www.kaggle.com/datasets/tobiasbueck/helpdesk-github-tickets)** (`a_github_issues_overview_dataset.csv`).
+
+| Metric / Stage | Details | Count / Shape |
+| :--- | :--- | :--- |
+| 📥 **Raw Dataset** | Original rows and columns loaded via Pandas | `15,955 rows × 16 cols` |
+| 🧼 **Label Normalization** | Lowercased & stripped `label_1`, removed `NaN`/empty values | `15,946 valid rows` |
+| 🎯 **Target Filtering** | Focused on top 4 well-defined classes (`bug`, `enhancement`, `documentation`, `good first issue`) | `13,973 clean records` |
+| 🏋️ **Training Set (80%)** | Stratified subset used to fit `TF-IDF` and train classifiers | `11,178 issues` |
+| 🧪 **Testing Set (20%)** | Unseen hold-out set for unbiased model evaluation | `2,795 issues` |
+| 🔢 **Feature Space** | `TfidfVectorizer(max_features=5000, stop_words="english")` | `5,000 TF-IDF features` |
+
+> [!NOTE]
+> **Why isn't the `.csv` file stored directly in this repository?**  
+> `a_github_issues_overview_dataset.csv` is ~27 MB, exceeding GitHub's 25 MB browser upload threshold. Keeping the repository lightweight ensures fast cloning while loading the dataset directly from Kaggle into Google Colab during execution.
+
+---
+
+## 🗺️ Project Roadmap & Execution Status
+
+| Phase | Module | Key Deliverables | Status |
+| :--- | :--- | :--- | :---: |
+| **Phase 1** | **Data Exploration** | Shape inspection, column schema verification, missing value audit, sample inspection | ✅ Done |
+| **Phase 2** | **Preprocessing & Splitting** | `title` + `body` concatenation, label cleaning, top-4 filtering, stratified 80/20 split, `TF-IDF` | ✅ Done |
+| **Phase 3** | **Model Training** | Baseline (`LogisticRegression` with balanced weights) & comparative model (`MultinomialNB`) | 🔄 In Progress |
+| **Phase 4** | **Evaluation & Insights** | `Accuracy`, `Precision`, `Recall`, `F1-Score`, `Confusion Matrix`, and error case analysis | ⏳ Pending |
+
+---
+
+## ⚡ Quickstart Guide (Google Colab)
+
+1. **Download Dataset:** Get `a_github_issues_overview_dataset.csv` from [Kaggle](https://www.kaggle.com/datasets/tobiasbueck/helpdesk-github-tickets).
+2. **Open Notebook:** Upload `project.ipynb` to [Google Colab](https://colab.research.google.com/).
+3. **Attach Dataset:** Upload `a_github_issues_overview_dataset.csv` to the Colab session storage (`Files` sidebar).
+4. **Execute Pipeline:** Click **Runtime → Run all** to reproduce preprocessing, vectorization, and model evaluation.
+
+---
+
+## 👥 Contributors
+
+<div align="center">
+
+| Role | Team Member | University ID | Assigned Scope |
+| :---: | :--- | :---: | :--- |
+| **Lead / Member 1** | **Tasneem Mazen Abu Nada** | `2320230959` | Phase 1 & Phase 2 (EDA, Cleaning, TF-IDF Pipeline) |
+| **Member 2** | *To be updated* | — | Phase 3 & Phase 4 (Model Training & Comparison) |
+| **Member 3** | *To be updated* | — | Phase 3 & Phase 4 (Metrics, Visualization & Error Analysis) |
+
+</div>
